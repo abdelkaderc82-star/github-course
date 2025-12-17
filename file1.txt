@@ -1,4 +1,5 @@
 i am learning git software
 updated
 
-updated in branch b1
+updated in branch b2
+
