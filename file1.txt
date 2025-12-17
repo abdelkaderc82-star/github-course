@@ -1,2 +1,4 @@
 i am learning git software
+updated
 
+updated in branch b1
